@@ -1,14 +1,5 @@
-<ul>
-  <li>[Home](https://github.com/Blackangel48/quizz-app/wiki)
-    <ul>
-      <li>Fontend
-      </li>
-      <li>Backend
-      </li>
-      <li>Database
-        <ul>
-          <li>Modèle de données</li>
-        </ul>
-    </ul>
-  </li>
-</ul>
+* [[Home|https://github.com/Blackangel48/quizz-app/wiki]]
+    * **Frontend**
+    * **Backend**
+    * **Database**
+        * [Modèle de données](URL_DE_TA_PAGE_MODELE)
