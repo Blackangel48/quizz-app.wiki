@@ -1,4 +1,4 @@
-### Modèle de données DB
+### Modèle du domaine DB
 
 ```plantuml
 @startuml
